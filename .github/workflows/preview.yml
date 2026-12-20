@@ -39,7 +39,7 @@ jobs:
       (github.event_name != 'pull_request' ||
         (!startsWith(github.head_ref, 'dependabot/') && !startsWith(github.head_ref, 'bootstrap/') &&
          github.event.pull_request.head.repo.full_name == github.repository))
-    uses: Craga89/standards/.github/workflows/cloudflare-preview.yml@a6c0c422ea2100cf43bb48aea5457a635fb55541 # v1
+    uses: Craga89/standards/.github/workflows/cloudflare-preview.yml@606ac4789dad517e4444cab74a39e641bb25b47a # v1
     permissions:
       contents: read
       statuses: write # the "Preview" status on the commit
