@@ -1,0 +1,265 @@
+{
+  "mobile": {
+    "runs": 3,
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66,
+      "agentic-browsing": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 921,
+      "largest-contentful-paint": 921,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 921,
+      "interactive": 921
+    },
+    "totalBytes": 87647,
+    "failing": [
+      {
+        "category": "performance",
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "display": "",
+        "items": [
+          {
+            "value": {
+              "type": "network-tree",
+              "chains": {
+                "5EF237C2BFF5F4806C63D2A5398AED40": {
+                  "url": "https://craigsworks.craga89.workers.dev/",
+                  "navStartToEndTime": 98,
+                  "transferSize": 13218,
+                  "isLongest": true,
+                  "children": {
+                    "2823.6": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/Faq.axz5JcYM.css",
+                      "navStartToEndTime": 151,
+                      "transferSize": 927,
+                      "isLongest": true,
+                      "children": {}
+                    },
+                    "2823.5": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/index.DWB9_jtt.css",
+                      "navStartToEndTime": 144,
+                      "transferSize": 5456,
+                      "children": {}
+                    },
+                    "2823.7": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/Contact.DQ6BP0Sm.css",
+                      "navStartToEndTime": 136,
+                      "transferSize": 1375,
+                      "children": {}
+                    },
+                    "2823.4": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/Base.DNn6AVn8.css",
+                      "navStartToEndTime": 133,
+                      "transferSize": 5755,
+                      "children": {}
+                    },
+                    "2823.8": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/Base.astro_astro_type_script_index_0_lang.BHKEUp0t.js",
+                      "navStartToEndTime": 120,
+                      "transferSize": 5348,
+                      "children": {}
+                    }
+                  }
+                }
+              },
+              "longestChain": {
+                "duration": 151
+              }
+            }
+          },
+          {
+            "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+            "value": {
+              "type": "text",
+              "value": "No origins were preconnected"
+            }
+          },
+          {
+            "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+            "value": {
+              "type": "text",
+              "value": "No additional origins are good candidates for preconnecting"
+            }
+          }
+        ]
+      },
+      {
+        "category": "performance",
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "display": "Est savings of 50 ms",
+        "items": [
+          {
+            "url": "https://craigsworks.craga89.workers.dev/assets/Faq.axz5JcYM.css",
+            "totalBytes": 927
+          },
+          {
+            "url": "https://craigsworks.craga89.workers.dev/assets/index.DWB9_jtt.css",
+            "totalBytes": 5456
+          },
+          {
+            "url": "https://craigsworks.craga89.workers.dev/assets/Contact.DQ6BP0Sm.css",
+            "totalBytes": 1375
+          },
+          {
+            "url": "https://craigsworks.craga89.workers.dev/assets/Base.DNn6AVn8.css",
+            "wastedMs": 150,
+            "totalBytes": 5755
+          }
+        ]
+      },
+      {
+        "category": "seo",
+        "id": "is-crawlable",
+        "title": "Page is blocked from indexing",
+        "score": 0,
+        "display": "",
+        "items": [
+          {},
+          {
+            "source": "https://craigsworks.craga89.workers.dev/robots.txt"
+          }
+        ]
+      }
+    ]
+  },
+  "desktop": {
+    "runs": 3,
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66,
+      "agentic-browsing": 100
+    },
+    "metrics": {
+      "first-contentful-paint": 261,
+      "largest-contentful-paint": 261,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 285,
+      "interactive": 261
+    },
+    "totalBytes": 87661,
+    "failing": [
+      {
+        "category": "performance",
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "score": 0,
+        "display": "",
+        "items": [
+          {
+            "value": {
+              "type": "network-tree",
+              "chains": {
+                "A098B7C23933EA8D05C7CA5064C18AB2": {
+                  "url": "https://craigsworks.craga89.workers.dev/",
+                  "navStartToEndTime": 65,
+                  "transferSize": 13210,
+                  "isLongest": true,
+                  "children": {
+                    "3383.4": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/Base.DNn6AVn8.css",
+                      "navStartToEndTime": 131,
+                      "transferSize": 5786,
+                      "isLongest": true,
+                      "children": {}
+                    },
+                    "3383.6": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/Faq.axz5JcYM.css",
+                      "navStartToEndTime": 107,
+                      "transferSize": 923,
+                      "children": {}
+                    },
+                    "3383.5": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/index.DWB9_jtt.css",
+                      "navStartToEndTime": 100,
+                      "transferSize": 5458,
+                      "children": {}
+                    },
+                    "3383.8": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/Base.astro_astro_type_script_index_0_lang.BHKEUp0t.js",
+                      "navStartToEndTime": 87,
+                      "transferSize": 5348,
+                      "children": {}
+                    },
+                    "3383.7": {
+                      "url": "https://craigsworks.craga89.workers.dev/assets/Contact.DQ6BP0Sm.css",
+                      "navStartToEndTime": 85,
+                      "transferSize": 1375,
+                      "children": {}
+                    }
+                  }
+                }
+              },
+              "longestChain": {
+                "duration": 131
+              }
+            }
+          },
+          {
+            "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+            "value": {
+              "type": "text",
+              "value": "No origins were preconnected"
+            }
+          },
+          {
+            "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+            "value": {
+              "type": "text",
+              "value": "No additional origins are good candidates for preconnecting"
+            }
+          }
+        ]
+      },
+      {
+        "category": "performance",
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0.5,
+        "display": "",
+        "items": [
+          {
+            "url": "https://craigsworks.craga89.workers.dev/assets/Base.DNn6AVn8.css",
+            "totalBytes": 5786
+          },
+          {
+            "url": "https://craigsworks.craga89.workers.dev/assets/Faq.axz5JcYM.css",
+            "totalBytes": 923
+          },
+          {
+            "url": "https://craigsworks.craga89.workers.dev/assets/index.DWB9_jtt.css",
+            "totalBytes": 5458
+          },
+          {
+            "url": "https://craigsworks.craga89.workers.dev/assets/Contact.DQ6BP0Sm.css",
+            "totalBytes": 1375
+          }
+        ]
+      },
+      {
+        "category": "seo",
+        "id": "is-crawlable",
+        "title": "Page is blocked from indexing",
+        "score": 0,
+        "display": "",
+        "items": [
+          {},
+          {
+            "source": "https://craigsworks.craga89.workers.dev/robots.txt"
+          }
+        ]
+      }
+    ]
+  }
+}
