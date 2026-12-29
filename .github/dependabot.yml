@@ -23,6 +23,11 @@ updates:
       # supports emnapi 2.
       - dependency-name: '@emnapi/runtime'
         update-types: ['version-update:semver-major']
+      # Pinned to 0.82.0 in package.json: from 0.83.0 oxfmt lays out .astro templates for Astro 7's
+      # `compressHTML: 'jsx'` (or, with `astro.compressHTML: 'html'`, adds whitespace between
+      # elements), and either way reformats 30 templates and changes the built HTML. Remove both
+      # once the templates' whitespace has been reviewed and the site reformatted on purpose.
+      - dependency-name: oxfmt
   - package-ecosystem: github-actions
     directory: /
     schedule:
